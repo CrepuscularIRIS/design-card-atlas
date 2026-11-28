@@ -1,6 +1,6 @@
 # Grok references · 2026-11
 
-归档/观察日期：2026-11-21、2026-11-22、2026-11-25（America/New_York）。图像版权归原作品权利人；媒体不随本库代码许可重新授权。本目录为 Grok 定期采集写入的参考库，非正式卡。
+归档/观察日期：2026-11-21、2026-11-22、2026-11-25、2026-11-28（America/New_York）。图像版权归原作品权利人；媒体不随本库代码许可重新授权。本目录为 Grok 定期采集写入的参考库，非正式卡。
 
 本文件自 2026-11-21 起补记当日收下的静帧来源；11-01 至 11-20 的收帧来源见各日 screening/grok/2026-11-*.csv 与 docs/grok-runs/。
 ## pipper47-stygga-2560.jpg · The Witcher: Stygga
@@ -1452,3 +1452,88 @@
 - 尺寸：2000×1336
 - SHA256：`d877eae38dfce339da6fa4c90774fe126a18b056e25cf651317f33a65a3e5e3e`
 - 许可备注：版权归 ronamis；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+本文件自 2026-11-28 起补记当日收下的静帧来源。
+## johnmarchant-space-station-v-2048.jpg · 2001: Station V
+
+- 作品名：2001 A Space Odyssey Station V
+- 作者：johnmarchant
+- 原始 URL：https://www.artstation.com/artwork/qJOXQn
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-11-28
+- 尺寸：2048×854
+- SHA256：06b90acbd43c969028c71965cd74f8a76a6fd01fd70e66ca44f6572ec8c389ea
+- 许可备注：版权归 johnmarchant；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## grantmhansen-city-of-bells-1920.jpg · City of Bells
+
+- 作品名：City of Bells
+- 作者：grantmhansen
+- 原始 URL：https://www.artstation.com/artwork/D9XG0
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-11-28
+- 尺寸：1920×960
+- SHA256：15fad710216876b669d771d766678e9fa764ff8426f0e480d7013eb007bb7acf
+- 许可备注：版权归 grantmhansen；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## heartoftempest-scarif-citadel-tower-3000.jpg · Scarif Citadel Tower
+
+- 作品名：Scarif Citadel Tower
+- 作者：heartoftempest
+- 原始 URL：https://www.artstation.com/artwork/dyakkK
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-11-28
+- 尺寸：3000×1688
+- SHA256：92aab50953f1d26a6f0c71aff185fcccc4980165a3156455b0a3e042b8e21963
+- 许可备注：版权归 heartoftempest；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## retzdesign-mustafar-fortress-1920.jpg · Mustafar Fortress
+
+- 作品名：Star Wars stories: Mustafar
+- 作者：retzdesign
+- 原始 URL：https://www.artstation.com/artwork/283aRa
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-11-28
+- 尺寸：1920×817
+- SHA256：5fa4be8a98f0e14ecd0cad1648dd2df5740e9e0f8a6fb994186c6b0e22f32c77
+- 许可备注：版权归 retzdesign；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## emanshiu-wallace-tower-2000.jpg · Wallace Tower
+
+- 作品名：Wallace tower for Bladerunner 2049
+- 作者：emanshiu
+- 原始 URL：https://www.artstation.com/artwork/4Ov0l
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-11-28
+- 尺寸：2000×921
+- SHA256：c83e6e87f6ef283f98e0df9ca20e1a56128f2101336f58b51ed0f0da5b587fde
+- 许可备注：版权归 emanshiu；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## ahmedjo-the-line-city-1920.jpg · The Line City
+
+- 作品名：The Line City - Neom Saudi Arabia
+- 作者：ahmedjo
+- 原始 URL：https://www.artstation.com/artwork/V2oZyn
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-11-28
+- 尺寸：1920×1080
+- SHA256：43f3b71c6cd7b774e005d04f5f5e39c82bcadc26563c1956b1c5de04f7582ae5
+- 许可备注：版权归 ahmedjo；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## wintermute-sietch-jacurutu-3500.jpg · Sietch Jacurutu
+
+- 作品名：Sietch Jacurutu - Dune
+- 作者：wintermute
+- 原始 URL：https://www.artstation.com/artwork/PoqObo
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-11-28
+- 尺寸：3500×1965
+- SHA256：94fd4041d6c36c70dde5f8e0496e3bab4507988ac6b77d920bbeec52ebe362e4
+- 许可备注：版权归 wintermute；ArtStation 公开作品；仅作视觉参考，不可自由商用。
