@@ -1,6 +1,6 @@
 # Grok references · 2026-11
 
-归档/观察日期：2026-11-21、2026-11-22、2026-11-25、2026-11-28（America/New_York）。图像版权归原作品权利人；媒体不随本库代码许可重新授权。本目录为 Grok 定期采集写入的参考库，非正式卡。
+归档/观察日期：2026-11-21、2026-11-22、2026-11-25、2026-11-28、2026-11-29（America/New_York）。图像版权归原作品权利人；媒体不随本库代码许可重新授权。本目录为 Grok 定期采集写入的参考库，非正式卡。
 
 本文件自 2026-11-21 起补记当日收下的静帧来源；11-01 至 11-20 的收帧来源见各日 screening/grok/2026-11-*.csv 与 docs/grok-runs/。
 ## pipper47-stygga-2560.jpg · The Witcher: Stygga
@@ -1537,3 +1537,40 @@
 - 尺寸：3500×1965
 - SHA256：94fd4041d6c36c70dde5f8e0496e3bab4507988ac6b77d920bbeec52ebe362e4
 - 许可备注：版权归 wintermute；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+
+## marcosroiz-trantor-depths-2550.jpg · Trantor Depths
+
+- 作品名：Foundation - The depths of Trantor
+- 作者：marcosroiz
+- 原始 URL：https://www.artstation.com/artwork/1x4o4L
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-11-29
+- 尺寸：2550×1430
+- SHA256：754eef6b84aba310a6e9fe14db91a0cf484c4875d994abf0ba2bf7f52858f242
+- 许可备注：版权归 marcosroiz；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## antifonthena-castle-spiriti-magni-3840.jpg · Castle of Spiriti Magni
+
+- 作品名：FZD/exterior - Divina Commedia: Castle of Spiriti Magni
+- 作者：antifonthena
+- 原始 URL：https://www.artstation.com/artwork/xJrmYX
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-11-29
+- 尺寸：3840×1836
+- SHA256：f9eeece726790eb7f483229643600f93d0a2ede6c71d62623b074fd1141e45db
+- 许可备注：版权归 antifonthena；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## napatchnpwt-karnaca-canal-1920.jpg · Karnaca Canal
+
+- 作品名：Dishonored 2 - Karnaca Fan Art
+- 作者：napatchnpwt
+- 原始 URL：https://www.artstation.com/artwork/zPmllD
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-11-29
+- 尺寸：1920×1080
+- SHA256：b1d475c0e31280428ae4f11ede911bbf71de94cc888707c7452490640cf2c655
+- 许可备注：版权归 napatchnpwt；ArtStation 公开作品；仅作视觉参考，不可自由商用。
