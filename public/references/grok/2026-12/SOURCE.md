@@ -2,7 +2,7 @@
 
 归档/观察日期：2026-12-01（America/New_York）。图像版权归原作品权利人；媒体不随本库代码许可重新授权。本目录为 Grok 定期采集写入的参考库，非正式卡。
 
-本文件自 2026-12-01 起补记当日收下的静帧来源。
+本文件自 2026-12-01 起补记收下的静帧来源；2026-12-02 续记。
 
 ## neilmiller-dredd-megacity-2401.jpg · Dredd Mega-city
 
@@ -63,3 +63,87 @@
 - 尺寸：2500×1458
 - SHA256：8e65438d7054eafda052b819d4165bf37b2a166e3315bfd6049f6948c6488743
 - 许可备注：版权归 andreasrocha；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## till_nowak-wakanda-golden-city-3366.jpg · Wakanda Golden City
+
+- 作品名：Black Panther - Wakanda's "Golden City"
+- 作者：till_nowak
+- 原始 URL：https://www.artstation.com/artwork/gavOE
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-02
+- 尺寸：3366×1430
+- SHA256：42fc22e4aad9de633c7345583c6ef57c0450174924b92b6024c95b01817d02de
+- 许可备注：版权归 till_nowak；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## franvegas-white-harbor-3000.jpg · White Harbor
+
+- 作品名：White Harbor concept art
+- 作者：franvegas
+- 原始 URL：https://www.artstation.com/artwork/R3NNme
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-02
+- 尺寸：3000×1750
+- SHA256：a43950fbdb99cf3e7fc21d315992c18b85fd301233c2304580c626561adea25e
+- 许可备注：版权归 franvegas；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## joakimericsson-middenheim-2500.jpg · Middenheim
+
+- 作品名：Middenheim - City of the White Wolf
+- 作者：joakimericsson
+- 原始 URL：https://www.artstation.com/artwork/mqqmo9
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-02
+- 尺寸：2500×1354
+- SHA256：26d4dddeadbc58d065ee890958da794b6a5c38580b43ff88afae8d0c3c26953f
+- 许可备注：版权归 joakimericsson；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## seanhargreaves-happy-valley-mars-3215.jpg · Happy Valley Mars Base
+
+- 作品名：FOR ALL MANKIND: Season 4. Happy Valley Mars Base.
+- 作者：seanhargreaves
+- 原始 URL：https://www.artstation.com/artwork/obYgxm
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-02
+- 尺寸：3215×1800
+- SHA256：07dac80890219041a8b417158fb63ce1e0fd1def0772cf5007dca234b2e098af
+- 许可备注：版权归 seanhargreaves；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## sourcecn-heyu-city-3840.jpg · 河屿城
+
+- 作品名：Personal work  river city 河屿城
+- 作者：sourcecn
+- 原始 URL：https://www.artstation.com/artwork/BXDKxk
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-02
+- 尺寸：3840×1641
+- SHA256：6c2f3e36a47bc6f3645ddecc14231a88e48f84168125dc4b2f8d94f8daa78ccc
+- 许可备注：版权归 sourcecn；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## dog_fashion_disco-anor-londo-3000.jpg · Anor Londo
+
+- 作品名：Dark Souls - Anor Londo
+- 作者：dog_fashion_disco
+- 原始 URL：https://www.artstation.com/artwork/xJ6AA2
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-02
+- 尺寸：3000×1800
+- SHA256：9061060453c7c4c9c8dd6d06318f8e5647daeb4b5f3638ee77bd31c97d0aa59f
+- 许可备注：版权归 dog_fashion_disco；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## juan_duarte-spire-temple-aerial-2560.jpg · Spire Temple Aerial
+
+- 作品名：Spire Temple - Aerial
+- 作者：juan_duarte
+- 原始 URL：https://www.artstation.com/artwork/J9oAb0
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-02
+- 尺寸：2560×1080
+- SHA256：e95e12d3cb3280e1ee23fa04c2b3080459b976456c0d445f353cfa8e447fe5ac
+- 许可备注：版权归 juan_duarte；ArtStation 公开作品；仅作视觉参考，不可自由商用。
