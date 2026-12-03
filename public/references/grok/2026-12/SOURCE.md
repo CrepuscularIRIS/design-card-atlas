@@ -2,7 +2,7 @@
 
 归档/观察日期：2026-12-01（America/New_York）。图像版权归原作品权利人；媒体不随本库代码许可重新授权。本目录为 Grok 定期采集写入的参考库，非正式卡。
 
-本文件自 2026-12-01 起补记收下的静帧来源；2026-12-02 续记。
+本文件自 2026-12-01 起补记收下的静帧来源；2026-12-02、2026-12-03 续记。
 
 ## neilmiller-dredd-megacity-2401.jpg · Dredd Mega-city
 
@@ -147,3 +147,63 @@
 - 尺寸：2560×1080
 - SHA256：e95e12d3cb3280e1ee23fa04c2b3080459b976456c0d445f353cfa8e447fe5ac
 - 许可备注：版权归 juan_duarte；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## christophernelson-edoras-meduseld-3840.jpg · Edoras Meduseld
+
+- 作品名：Edoras and the Golden Hall of Meduseld
+- 作者：christophernelson
+- 原始 URL：https://www.artstation.com/artwork/yDKxZ9
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-03
+- 尺寸：3840×2560
+- SHA256：d21b9e27b482f25a06bc5446d94fe191a0af83ea61f18e071a783ed52b9f382e
+- 许可备注：版权归 christophernelson；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## samhein-imrryr-dreaming-city-3842.jpg · Imrryr Dreaming City
+
+- 作品名：Imrryr. The Dreaming City
+- 作者：samhein
+- 原始 URL：https://www.artstation.com/artwork/ndQnNo
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-03
+- 尺寸：3456×3842
+- SHA256：d282e1567ca916377484878577d5f37a00b0f2742eac8969f412d59a5bd837a3
+- 许可备注：版权归 samhein；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## supranutz-irem-city-of-pillars-2500.jpg · Irem City of Pillars
+
+- 作品名：Irem, "City of Pillars"
+- 作者：supranutz
+- 原始 URL：https://www.artstation.com/artwork/48VkrL
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-03
+- 尺寸：2500×1406
+- SHA256：19cc8058d42c5db17bd5433a9ab71ab529f6f37f8157ddbad933106a09c5be09
+- 许可备注：版权归 supranutz；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## kostas_sillignakis-keep-of-the-tides-3840.jpg · Keep of the Tides
+
+- 作品名：The Keep of the Tides
+- 作者：kostas_sillignakis
+- 原始 URL：https://www.artstation.com/artwork/Nq6WzD
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-03
+- 尺寸：3840×1692
+- SHA256：91e6233aa031c795008678043a5be41ed2805a0c9a80d7714a311aab032e6dd0
+- 许可备注：版权归 kostas_sillignakis；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## rizo-minas-tirith-gate-1920.jpg · Minas Tirith Gate
+
+- 作品名：Minas Tirith Gate
+- 作者：rizo
+- 原始 URL：https://www.artstation.com/artwork/XnZ5k0
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-03
+- 尺寸：1920×1920
+- SHA256：03b15a0c5fb0acc64dfddaf3186588c433dcb1e370a59f54db97df2d6ab5e8e1
+- 许可备注：版权归 rizo；ArtStation 公开作品；仅作视觉参考，不可自由商用。
