@@ -2,7 +2,7 @@
 
 归档/观察日期：2026-12-01（America/New_York）。图像版权归原作品权利人；媒体不随本库代码许可重新授权。本目录为 Grok 定期采集写入的参考库，非正式卡。
 
-本文件自 2026-12-01 起补记收下的静帧来源；2026-12-02、2026-12-03 续记。
+本文件自 2026-12-01 起补记收下的静帧来源；2026-12-02、2026-12-03、2026-12-04 续记。
 
 ## neilmiller-dredd-megacity-2401.jpg · Dredd Mega-city
 
@@ -207,3 +207,63 @@
 - 尺寸：1920×1920
 - SHA256：03b15a0c5fb0acc64dfddaf3186588c433dcb1e370a59f54db97df2d6ab5e8e1
 - 许可备注：版权归 rizo；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## ihf95-senpou-temple-mt-kongo-3840.jpg · Senpou Temple
+
+- 作品名：Senpou Temple, Mt. Kongo
+- 作者：ihf95
+- 原始 URL：https://www.artstation.com/artwork/W23l5J
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-04
+- 尺寸：3840×2162
+- SHA256：99ab2901093f95ea9e8d4833357dbc556d6e163ad14c71eb746fbbb6f55d35ab
+- 许可备注：版权归 ihf95；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## bullish3d-giedi-prime-1920.jpg · Giedi Prime
+
+- 作品名：My take on Giedi Prime - Homeworld of House Harkonnen - Dune
+- 作者：bullish3d
+- 原始 URL：https://www.artstation.com/artwork/xDkXRX
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-04
+- 尺寸：1920×1080
+- SHA256：fb909400c6ef9d4ebf27d45f059cc8a30f61c64492ab0b508932d94d9389d769
+- 许可备注：版权归 bullish3d；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## chenchen325-peach-blossom-island-1920.jpg · Peach Blossom Island
+
+- 作品名：Scene Design-Peach Blossom Island
+- 作者：chenchen325
+- 原始 URL：https://www.artstation.com/artwork/dy6EPe
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-04
+- 尺寸：1920×1040
+- SHA256：3deb06651d203f74bddb9d71819097c8254c88220d5a1882f09c8babcfcccb27
+- 许可备注：版权归 chenchen325；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## siyaohuang-dragon-king-palace-2996.jpg · Dragon King Palace
+
+- 作品名：Palace of the Dragon King of the Undersea Kingdom
+- 作者：siyaohuang
+- 原始 URL：https://www.artstation.com/artwork/1N04Qe
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-04
+- 尺寸：2996×1210
+- SHA256：dcb419b0337ce4652f336ae52250dc4477afab25e686d38bd301620c8c292647
+- 许可备注：版权归 siyaohuang；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## ikerpaz-tower-of-babel-1920.jpg · Tower of Babel
+
+- 作品名：Tower of Babel.
+- 作者：ikerpaz
+- 原始 URL：https://www.artstation.com/artwork/AVrle
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-04
+- 尺寸：1920×1080
+- SHA256：9fca73ceba8f3d37a1fd4229a2a9844a6ea9ea404f10c41587bd6ea8f89de1d5
+- 许可备注：版权归 ikerpaz；ArtStation 公开作品；仅作视觉参考，不可自由商用。
