@@ -2,7 +2,7 @@
 
 归档/观察日期：2026-12-01（America/New_York）。图像版权归原作品权利人；媒体不随本库代码许可重新授权。本目录为 Grok 定期采集写入的参考库，非正式卡。
 
-本文件自 2026-12-01 起补记收下的静帧来源；2026-12-02、2026-12-03、2026-12-04 续记。
+本文件自 2026-12-01 起补记收下的静帧来源；2026-12-02、2026-12-03、2026-12-04、2026-12-05 续记。
 
 ## neilmiller-dredd-megacity-2401.jpg · Dredd Mega-city
 
@@ -267,3 +267,39 @@
 - 尺寸：1920×1080
 - SHA256：9fca73ceba8f3d37a1fd4229a2a9844a6ea9ea404f10c41587bd6ea8f89de1d5
 - 许可备注：版权归 ikerpaz；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## mayurchauhan4-hastinapur-1920.jpg · Hastinapur
+
+- 作品名：Hastinapur / Ancient Indian City
+- 作者：mayurchauhan4
+- 原始 URL：https://www.artstation.com/artwork/KR1l2X
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-05
+- 尺寸：1920×1080
+- SHA256：fda3f4ea126b06f4b2f5d02f475ff14250bc15c733b47eac246fa0eb3112aebf
+- 许可备注：版权归 mayurchauhan4；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## jakeopp-snowhead-temple-2969.jpg · Snowhead Temple
+
+- 作品名：Majoras Mask - Snowhead Temple and Mountain Village
+- 作者：jakeopp
+- 原始 URL：https://www.artstation.com/artwork/dLvdx
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-05
+- 尺寸：2969×1670
+- SHA256：9a1ee3c6b5f6c1ffa356af2cddc5ee7c330865b317fe287914f595268a2afe27
+- 许可备注：版权归 jakeopp；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## kodah-camorr-1920.jpg · Camorr
+
+- 作品名：Landscape Concept Design from "Gentleman Bastards" by Scott Lynch
+- 作者：kodah
+- 原始 URL：https://www.artstation.com/artwork/nE4B6K
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-05
+- 尺寸：1920×1080
+- SHA256：34003c8a722638546462818d2ff89637bc63df84485f1512dbedbc9c06b9256c
+- 许可备注：版权归 kodah；ArtStation 公开作品；仅作视觉参考，不可自由商用。
