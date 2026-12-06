@@ -303,3 +303,75 @@
 - 尺寸：1920×1080
 - SHA256：34003c8a722638546462818d2ff89637bc63df84485f1512dbedbc9c06b9256c
 - 许可备注：版权归 kodah；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## jordi-coruscant-cityscape-3700.jpg · Coruscant Cityscape
+
+- 作品名：Coruscant Inspired Cityscape
+- 作者：jordi
+- 原始 URL：https://www.artstation.com/artwork/mq8Nxy
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-06
+- 尺寸：3700×1270
+- SHA256：39c9c9524b12982de42019fae0a8f031caf365147a089e3bc841df871b5a5f33
+- 许可备注：版权归 jordi；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## user-3449744-iron-oath-forge-city-3840.jpg · Iron-Oath Forge City
+
+- 作品名：The Iron-Oath Forge City — Environment Concept Art
+- 作者：user-3449744
+- 原始 URL：https://www.artstation.com/artwork/G1m94B
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-06
+- 尺寸：3840×1646
+- SHA256：e780951929f4b04b73363572e245f19a042f9529156d4405d3dd066b3d4eacb6
+- 许可备注：版权归 user-3449744；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## gs-studio-vargaard-city-3296.jpg · Vargaard City
+
+- 作品名：Vargaard City - Environment Concept Art
+- 作者：gs-studio
+- 原始 URL：https://www.artstation.com/artwork/o0x18k
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-06
+- 尺寸：3296×1648
+- SHA256：19607d235d11e2bfdf14beab95ba4499696cfd063618cb7db9f143d9cfa50b2c
+- 许可备注：版权归 gs-studio；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## estellax-palace-in-the-mountain-3840.jpg · Palace in the Mountain
+
+- 作品名：Palace in the Mountain
+- 作者：estellax
+- 原始 URL：https://www.artstation.com/artwork/03AZm8
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-06
+- 尺寸：3840×1632
+- SHA256：ad5661177617c2c0aea42c7b51ab462cb1da0c909bfbc0b4fed2f95ad7e680c2
+- 许可备注：版权归 estellax；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## cg_geek-kings-landing-castle-3840.jpg · Kings Landing Castle
+
+- 作品名：Kings Landing Castle
+- 作者：cg_geek
+- 原始 URL：https://www.artstation.com/artwork/BAGx4
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-06
+- 尺寸：3840×2160
+- SHA256：abb921e38d6edf02d055c63f65d9b1e10539d5dee6c63e520684dfe53fcb2e2b
+- 许可备注：版权归 cg_geek；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## liuqing-ancient-city-gate-2000.jpg · Ancient City Gate
+
+- 作品名：Ancient City Gate
+- 作者：liuqing
+- 原始 URL：https://www.artstation.com/artwork/AXwny
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-06
+- 尺寸：2000×800
+- SHA256：f55d52aa206cfc42c90d4f72c88693af4edbc49e90387c16b56a435ba83f1d87
+- 许可备注：版权归 liuqing；ArtStation 公开作品；仅作视觉参考，不可自由商用。
