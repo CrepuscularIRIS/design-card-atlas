@@ -375,3 +375,51 @@
 - 尺寸：2000×800
 - SHA256：f55d52aa206cfc42c90d4f72c88693af4edbc49e90387c16b56a435ba83f1d87
 - 许可备注：版权归 liuqing；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## marvinhillmann-agriont-royal-palace-3840.jpg · Agriont Royal Palace
+
+- 作品名：The Royal Palace - The Agriont
+- 作者：marvinhillmann
+- 原始 URL：https://www.artstation.com/artwork/29N6LY
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-07
+- 尺寸：3840×2160
+- SHA256：a448cab305956f5e993ecfbc55e58803829d91fce6554ea24d79ca615300edfa
+- 许可备注：版权归 marvinhillmann；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## robertscottjones-sakrsa-capital-1950.jpg · Sakrsa Capital
+
+- 作品名：Sakrsa capital of Dar-Purám
+- 作者：robertscottjones
+- 原始 URL：https://www.artstation.com/artwork/6bZ4P0
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-07
+- 尺寸：1950×750
+- SHA256：ff8e05fa2baa0e45a0dfe5bae5ced59e21c3be431d2d0a6cbca33669243204cc
+- 许可备注：版权归 robertscottjones；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## manuel_bergamini-jedha-city-3840.jpg · Jedha City
+
+- 作品名：Jedha City
+- 作者：manuel_bergamini
+- 原始 URL：https://www.artstation.com/artwork/lGxXkG
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-07
+- 尺寸：3840×1607
+- SHA256：a5bf7be9010f413b632f2bee94f2ecc918ecf7fc95c3db2815ccc7ca88a53944
+- 许可备注：版权归 manuel_bergamini；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## jamesdargie-deadlight-station-2500.jpg · Deadlight Station
+
+- 作品名：Deadlight Station
+- 作者：jamesdargie
+- 原始 URL：https://www.artstation.com/artwork/kNWZ02
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-07
+- 尺寸：2500×1867
+- SHA256：afa56a47972b51611b90b952124e36ad436f8f02438a7d4c1819d512d321b1e9
+- 许可备注：版权归 jamesdargie；ArtStation 公开作品；仅作视觉参考，不可自由商用。
