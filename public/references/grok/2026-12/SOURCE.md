@@ -423,3 +423,15 @@
 - 尺寸：2500×1867
 - SHA256：afa56a47972b51611b90b952124e36ad436f8f02438a7d4c1819d512d321b1e9
 - 许可备注：版权归 jamesdargie；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## draw_z-changan-panorama-2700.jpg · 长安城全景
+
+- 作品名：长安城全景
+- 作者：draw_z
+- 原始 URL：https://www.artstation.com/artwork/gQnOP
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目页对应 CDN 官方大图（4k/large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-08
+- 尺寸：2700×1151
+- SHA256：2f007c8575ce2a151359f68303ccc5dc204db18246741be73ff20411d5957e6a
+- 许可备注：版权归 draw_z；ArtStation 公开作品；仅作视觉参考，不可自由商用。
