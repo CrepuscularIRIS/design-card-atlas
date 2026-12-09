@@ -435,3 +435,39 @@
 - 尺寸：2700×1151
 - SHA256：2f007c8575ce2a151359f68303ccc5dc204db18246741be73ff20411d5957e6a
 - 许可备注：版权归 draw_z；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## jmichael-gondolin-hidden-city-3840.jpg · Gondolin - The Hidden City
+
+- 作品名：Gondolin - The Hidden City
+- 作者：jmichael
+- 原始 URL：https://www.artstation.com/artwork/aobqqJ
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-09
+- 尺寸：3840×1608
+- SHA256：a37c7e00dcac543b03acb90e0cc52c7f3064e44e92bb6490c041a848d699f3af
+- 许可备注：版权归 jmichael；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## closepapa-etina-great-temple-2752.jpg · Etina Great Temple
+
+- 作品名：Etina Great Temple-에티스 대신전 외부
+- 作者：closepapa
+- 原始 URL：https://www.artstation.com/artwork/dykVrJ
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-09
+- 尺寸：2752×1536
+- SHA256：f96ed4013aafd6d549bed9e6685c8736e707cf93b7293bc12dc5584c8c5c1c7e
+- 许可备注：版权归 closepapa；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## marvcg-castle-on-the-cliffs-3269.jpg · Castle on the cliffs
+
+- 作品名：Castle on the cliffs
+- 作者：marvcg
+- 原始 URL：https://www.artstation.com/artwork/wVKEO
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。右下角有作者淡签名 MARVINFUNKE，未去除。动态画面不适用。
+- 截取日期：2026-12-09
+- 尺寸：3269×1440
+- SHA256：f0bc65940ba23c5ef7741e58737bc5f60b549797a18b51bba401cf272e59a28a
+- 许可备注：版权归 marvcg；ArtStation 公开作品；仅作视觉参考，不可自由商用。
