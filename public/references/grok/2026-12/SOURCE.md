@@ -471,3 +471,99 @@
 - 尺寸：3269×1440
 - SHA256：f0bc65940ba23c5ef7741e58737bc5f60b549797a18b51bba401cf272e59a28a
 - 许可备注：版权归 marvcg；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## kentarokameda-cloud-city-3840.jpg · Cloud City
+
+- 作品名：Cloud City
+- 作者：kentarokameda
+- 原始 URL：https://www.artstation.com/artwork/nYalE4
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。左下角有作者淡签名 Kameda，未去除。动态画面不适用。
+- 截取日期：2026-12-10
+- 尺寸：3840×1884
+- SHA256：b8e233761688bd8bda7514f1dde53874724e5ec01a8831f03e9cef8f6533b1a5
+- 许可备注：版权归 kentarokameda；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## karlkka-harbor-city-2560.jpg · Harbor city
+
+- 作品名：Harbor city
+- 作者：karlkka
+- 原始 URL：https://www.artstation.com/artwork/lDl5qY
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。右前景礁岩上有作者淡签名，未去除。动态画面不适用。
+- 截取日期：2026-12-10
+- 尺寸：2560×990
+- SHA256：3efe8f567a8c61eb4e3eca8b8860a917c49f6201e1b93442fde1caabb03cad2d
+- 许可备注：版权归 karlkka；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## borislav_art-byzantine-fantasy-city-3840.jpg · Byzantine fantasy city
+
+- 作品名：Byzantine fantasy city
+- 作者：borislav_art
+- 原始 URL：https://www.artstation.com/artwork/NqYdng
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-10
+- 尺寸：3840×1862
+- SHA256：e99678db73f9d387fa5d5fa629b30b586f29e8e8de9b4400abedc87573723d20
+- 许可备注：版权归 borislav_art；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## stefanomanente-gothic-city-3840.jpg · Gothic City Concept
+
+- 作品名：Gothic City Concept
+- 作者：stefanomanente
+- 原始 URL：https://www.artstation.com/artwork/g0891E
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-10
+- 尺寸：3840×1620
+- SHA256：43ae78d13e26518e010eeb615d4ceb5b1772637b05f0062db83c022a5b54e742
+- 许可备注：版权归 stefanomanente；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## markgraham1-mordian-hive-city-3840.jpg · Mordian Hive city
+
+- 作品名：Mordian Hive city
+- 作者：markgraham1
+- 原始 URL：https://www.artstation.com/artwork/G1ar54
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-10
+- 尺寸：3840×2160
+- SHA256：b5a40ad4e145b1e5e9fff87d137d1175719c1f539cdd328a37b66f2d5692c075
+- 许可备注：版权归 markgraham1；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## orioto-crystal-palace-1920.jpg · Crystal Palace
+
+- 作品名：Crystal Palace
+- 作者：orioto
+- 原始 URL：https://www.artstation.com/artwork/G861X3
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-10
+- 尺寸：1920×1200
+- SHA256：0dfd78ac8394943cfebf7d179a581b64f725630aab0e2f84838e8b54d499d521
+- 许可备注：版权归 orioto；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## menyhei-cloud-city-scifi-2500.jpg · Cloud City
+
+- 作品名：Cloud City
+- 作者：menyhei
+- 原始 URL：https://www.artstation.com/artwork/yKgK9
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-10
+- 尺寸：2500×1110
+- SHA256：61fc63aaafa4d5824d4d9913485af58e8bee326175e39f9bea96c87a669f18bf
+- 许可备注：版权归 menyhei；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## sunwei-gothic-city-2880.jpg · Gothic City
+
+- 作品名：Gothic City
+- 作者：sunwei
+- 原始 URL：https://www.artstation.com/artwork/b5mrOv
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-10
+- 尺寸：2880×4992
+- SHA256：78e02ccdf096333801d74624a3da4558dd585e7c88e1cdb2f314bb7c51475087
+- 许可备注：版权归 sunwei；ArtStation 公开作品；仅作视觉参考，不可自由商用。
