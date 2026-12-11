@@ -567,3 +567,75 @@
 - 尺寸：2880×4992
 - SHA256：78e02ccdf096333801d74624a3da4558dd585e7c88e1cdb2f314bb7c51475087
 - 许可备注：版权归 sunwei；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## pozong-abandoned-city-3829.jpg · Abandoned city
+
+- 作品名：Abandoned city
+- 作者：pozong
+- 原始 URL：https://www.artstation.com/artwork/RY6vWe
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-11
+- 尺寸：3829×3321
+- SHA256：5e0a37732e6b60b9d9300d0228e719ddbe5a5ac65a345441f19f074639d013e7
+- 许可备注：版权归 pozong；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## kevinart-abandoned-taoist-temple-3840.jpg · Abandoned Taoist temple
+
+- 作品名：Abandoned Taoist temple
+- 作者：kevinart
+- 原始 URL：https://www.artstation.com/artwork/lGlVXV
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-11
+- 尺寸：3840×1599
+- SHA256：e78bd6a8d690a02837b1b4ced0ce0e22f5db6c4a6c0694fbb5b49584a46a0e87
+- 许可备注：版权归 kevinart；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## leonnguyen-ancient-temple-city-3000.jpg · Ancient temple city
+
+- 作品名：Ancient temple city
+- 作者：leonnguyen
+- 原始 URL：https://www.artstation.com/artwork/q980YD
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-11
+- 尺寸：3000×1621
+- SHA256：8e6b85582701a7fc36667db15a2173da88697547779ad6239240d6a22f8b0ce3
+- 许可备注：版权归 leonnguyen；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## bzbek-desert-dune-city-1920.jpg · Desert Dune City
+
+- 作品名：Desert Dune City
+- 作者：bzbek
+- 原始 URL：https://www.artstation.com/artwork/lVwyyO
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-11
+- 尺寸：1920×804
+- SHA256：9184cca1f699bf1f8ed70644bc6330bbabbcc5280901c00b994a68bd394f1f04
+- 许可备注：版权归 bzbek；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## gradyart-haven-styljor-castle-3840.jpg · Haven - Styljor, The Castle Under the Lake
+
+- 作品名：Haven - Styljor, The Castle Under the Lake
+- 作者：gradyart
+- 原始 URL：https://www.artstation.com/artwork/lx5wdO
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-11
+- 尺寸：3840×2159
+- SHA256：bd289c8474bff1c9033ef58afecd4b3754c10454310186042109fd2c55463c02
+- 许可备注：版权归 gradyart；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## won-geum-eastern-palace-garden-3840.jpg · Eastern Palace Garden
+
+- 作品名：Eastern Palace Garden
+- 作者：won-geum
+- 原始 URL：https://www.artstation.com/artwork/lEVQao
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-11
+- 尺寸：3840×1979
+- SHA256：39f404fa64701cf5e58433e91fffbde58c76ce065684f76553801ef7dfe61851
+- 许可备注：版权归 won-geum；ArtStation 公开作品；仅作视觉参考，不可自由商用。
