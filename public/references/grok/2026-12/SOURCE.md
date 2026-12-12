@@ -639,3 +639,39 @@
 - 尺寸：3840×1979
 - SHA256：39f404fa64701cf5e58433e91fffbde58c76ce065684f76553801ef7dfe61851
 - 许可备注：版权归 won-geum；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## ingraban-castle-studies-2880.jpg · Castle Studies
+
+- 作品名：Castle Studies
+- 作者：ingraban
+- 原始 URL：https://www.artstation.com/artwork/nY5bG1
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-12
+- 尺寸：2880×1225
+- SHA256：4c65f0b2bc42caeaab2b6b9090f1b70e2a403bb5792391f241a263f2094de2a0
+- 许可备注：版权归 ingraban；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## wangeric609-ancient-palace-3840.jpg · Ancient Palace
+
+- 作品名：Ancient Palace
+- 作者：wangeric609
+- 原始 URL：https://www.artstation.com/artwork/eR5zDP
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-12
+- 尺寸：3840×2025
+- SHA256：50d07f99a2be5405eb88d0d0fcb398c02fd3de26dd742b633634e9e2840fd514
+- 许可备注：版权归 wangeric609；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## kokenunezworks-castle-on-the-lake-3840.jpg · Castle on the Lake
+
+- 作品名：Castle on the Lake
+- 作者：kokenunezworks
+- 原始 URL：https://www.artstation.com/artwork/Nx4bO5
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-12
+- 尺寸：3840×1660
+- SHA256：a73e493a4223ced85f777cdac876890a6a259824dc39f5a5b8e72385181f53a6
+- 许可备注：版权归 kokenunezworks；ArtStation 公开作品；仅作视觉参考，不可自由商用。
