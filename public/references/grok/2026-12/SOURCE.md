@@ -675,3 +675,51 @@
 - 尺寸：3840×1660
 - SHA256：a73e493a4223ced85f777cdac876890a6a259824dc39f5a5b8e72385181f53a6
 - 许可备注：版权归 kokenunezworks；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## holy-ho-alien-ruins-airship-1920.jpg · Alien Ruins airship
+
+- 作品名：Alien Ruins airship
+- 作者：holy-ho
+- 原始 URL：https://www.artstation.com/artwork/q9K31y
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-13
+- 尺寸：1920×1080
+- SHA256：0111b1903fa1fd476aa6697204ac36e4a5b501d303cfe0832560466d277fc3ee
+- 许可备注：版权归 holy-ho；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## andreasmaan-city-by-the-sea-2304.jpg · City by the sea
+
+- 作品名：- City by the sea -
+- 作者：andreasmaan
+- 原始 URL：https://www.artstation.com/artwork/mzeA4v
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-13
+- 尺寸：2304×1536
+- SHA256：0d85dde4df5ce877588c97f9a4e0cf5ca82e80388d51b1b4bc5d826b6c5f93a0
+- 许可备注：版权归 andreasmaan；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## monsterdrawing7-a-flooded-city-1920.jpg · A flooded city
+
+- 作品名：A flooded city
+- 作者：monsterdrawing7
+- 原始 URL：https://www.artstation.com/artwork/2x5Zey
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-13
+- 尺寸：1920×1080
+- SHA256：6c5be9e773b921181769dfa802dda13dac51412cd5d6b679726c80a2ed8f6c4e
+- 许可备注：版权归 monsterdrawing7；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## josue_hc-city-of-constantinople-2048.jpg · City of Constantinople, Fetih 1453
+
+- 作品名：City of Constantinople, Fetih 1453
+- 作者：josue_hc
+- 原始 URL：https://www.artstation.com/artwork/EVwGY2
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-13
+- 尺寸：2048×1107
+- SHA256：a2cc771c0b1721c6eb6df82b5db57a03736b8ee387f89290216ea478a1c4c47c
+- 许可备注：版权归 josue_hc；ArtStation 公开作品；仅作视觉参考，不可自由商用。
