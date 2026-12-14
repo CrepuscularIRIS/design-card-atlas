@@ -723,3 +723,99 @@
 - 尺寸：2048×1107
 - SHA256：a2cc771c0b1721c6eb6df82b5db57a03736b8ee387f89290216ea478a1c4c47c
 - 许可备注：版权归 josue_hc；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## rafalb-castle-2-4000.jpg · Castle 2
+
+- 作品名：Castle 2
+- 作者：rafalb
+- 原始 URL：https://www.artstation.com/artwork/xDXXaR
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（original）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-14
+- 尺寸：4000×2000
+- SHA256：da9f3b4510679c213301337edc912cd471c7d021e07d82d17a39e0e0c7c48dbd
+- 许可备注：版权归 rafalb；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## nicolaspinto-mountain-castle-1920.jpg · Mountain castle matte painting
+
+- 作品名：Mountain castle matte painting
+- 作者：nicolaspinto
+- 原始 URL：https://www.artstation.com/artwork/N5kLaD
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-14
+- 尺寸：1920×1080
+- SHA256：2d49f1ef03586e1a6d4ed3d0524b6a64ca2b3ccaec8ca975d94684102b17222e
+- 许可备注：版权归 nicolaspinto；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## martinkolejak-orava-castle-1920.jpg · Orava Castle Matte Painting
+
+- 作品名：Orava Castle Matte Painting
+- 作者：martinkolejak
+- 原始 URL：https://www.artstation.com/artwork/Kr6zwX
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-14
+- 尺寸：1920×1080
+- SHA256：6aa52cdff04995a0cb9efbf5fc7e48ff5d4336e271e7901aeb820398d13f4fca
+- 许可备注：版权归 martinkolejak；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## artforge-studio-fantasy-kingdom-city-panorama-3000.jpg · Fantasy Kingdom · City Panorama Concept
+
+- 作品名：Fantasy Kingdom · City Panorama Concept
+- 作者：artforge-studio
+- 原始 URL：https://www.artstation.com/artwork/YG9zbq
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-14
+- 尺寸：3000×1751
+- SHA256：2760b952400324a72d662ef36f3f83ed11b5b703a6e6ac8110cb0a5c61b606fd
+- 许可备注：版权归 artforge-studio；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## zpz-persian-city-2300.jpg · Persian City
+
+- 作品名：Persian City
+- 作者：zpz
+- 原始 URL：https://www.artstation.com/artwork/KWLzB
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-14
+- 尺寸：2300×1045
+- SHA256：227609551e0b389b8a73231ec48611ba7cccc2b8fe9e35ce3d89863d19e0a134
+- 许可备注：版权归 zpz；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## maugerbaptiste3-argone-white-city-3840.jpg · ARGONE - The White City
+
+- 作品名：ARGONE - The White City
+- 作者：maugerbaptiste3
+- 原始 URL：https://www.artstation.com/artwork/OvDAq8
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-14
+- 尺寸：3840×2160
+- SHA256：8a3ae60a9c394d605de5640143070defffd15d75348c70352a8e02c1094d58c3
+- 许可备注：版权归 maugerbaptiste3；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## mornwuchen1-dawn-castle-3840.jpg · Dawn Castle
+
+- 作品名：Dawn Castle
+- 作者：mornwuchen1
+- 原始 URL：https://www.artstation.com/artwork/xD24br
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-14
+- 尺寸：3840×1945
+- SHA256：7bbc4410f608f3a90b4ec70a241dc2f953c909a31e46f99de3b73a44add2492d
+- 许可备注：版权归 mornwuchen1；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## georgfk-fantasy-mountain-city-3840.jpg · Fantasy Mountain City
+
+- 作品名：Fantasy Mountain City
+- 作者：georgfk
+- 原始 URL：https://www.artstation.com/artwork/8waDy6
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-14
+- 尺寸：3840×2059
+- SHA256：de6ace696e6f6870fe485a20280286e8bca87658eee1c37c81080a3a726b6e17
+- 许可备注：版权归 georgfk；ArtStation 公开作品；仅作视觉参考，不可自由商用。
