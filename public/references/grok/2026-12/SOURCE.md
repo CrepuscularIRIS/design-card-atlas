@@ -819,3 +819,75 @@
 - 尺寸：3840×2059
 - SHA256：de6ace696e6f6870fe485a20280286e8bca87658eee1c37c81080a3a726b6e17
 - 许可备注：版权归 georgfk；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## sunny2669-chinese-xianxia-film-scene-2480.jpg · 中国风修仙影视场景
+
+- 作品名：中国风修仙影视场景
+- 作者：sunny2669
+- 原始 URL：https://www.artstation.com/artwork/39g96m
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-15
+- 尺寸：2480×1116
+- SHA256：5f8be91de6c876cb021839116433299a184de0b9df75980872dafe6b5264a2a2
+- 许可备注：版权归 sunny2669；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## lowmeining3-the-drifted-kingdom-3840.jpg · The Drifted Kingdom
+
+- 作品名：The Drifted Kingdom
+- 作者：lowmeining3
+- 原始 URL：https://www.artstation.com/artwork/lExoBa
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-15
+- 尺寸：3840×2160
+- SHA256：6efbbf97693a03eec9a3370e180d5c1b200a8d50f83aa1c3028b0fd0e3180c75
+- 许可备注：版权归 lowmeining3；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## loganturner-the-island-2100-3840.jpg · The Island 2100
+
+- 作品名：The Island 2100
+- 作者：loganturner
+- 原始 URL：https://www.artstation.com/artwork/PmyX9L
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-15
+- 尺寸：3840×1607
+- SHA256：0f91518a640f686b719358e8727156c4412dc806fbd7caa240a147827c641fda
+- 许可备注：版权归 loganturner；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## yingxu9-city-of-changan-2844.jpg · City of Chang'an
+
+- 作品名：City of Chang'an
+- 作者：yingxu9
+- 原始 URL：https://www.artstation.com/artwork/kNnRW2
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-15
+- 尺寸：2844×1190
+- SHA256：429beb9b4bc5e6d906542ebb580a08048424fca73dad515a32def8881ac9e584
+- 许可备注：版权归 yingxu9；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## christianhaley-future-city-1920.jpg · Future City
+
+- 作品名：Future City
+- 作者：christianhaley
+- 原始 URL：https://www.artstation.com/artwork/VY6D4
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-15
+- 尺寸：1920×864
+- SHA256：451face65787112fa33cbacfd312a2e539565decc4dbcf67b5a8c876f6a7ac5d
+- 许可备注：版权归 christianhaley；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## rvolentino-future-city-2629.jpg · Future city
+
+- 作品名：Future city
+- 作者：rvolentino
+- 原始 URL：https://www.artstation.com/artwork/Vy20Rg
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-15
+- 尺寸：2629×1337
+- SHA256：849cfb38ea126ec9f96a5c4660eba44c24b409f79f00b8f02870de2e4de22371
+- 许可备注：版权归 rvolentino；ArtStation 公开作品；仅作视觉参考，不可自由商用。
