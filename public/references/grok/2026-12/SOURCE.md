@@ -891,3 +891,99 @@
 - 尺寸：2629×1337
 - SHA256：849cfb38ea126ec9f96a5c4660eba44c24b409f79f00b8f02870de2e4de22371
 - 许可备注：版权归 rvolentino；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## alexisvynckier-snow-temple-2350.jpg · SNOW TEMPLE
+
+- 作品名：SNOW TEMPLE
+- 作者：alexisvynckier
+- 原始 URL：https://www.artstation.com/artwork/d8D8PX
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（original）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-19
+- 尺寸：2350×1000
+- SHA256：db285c25ead369e5f63a805093104c6e5bd9247522ce57b8500ec451b4ad431b
+- 许可备注：版权归 alexisvynckier；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## maxde-industrial-dystopian-city-3002.jpg · Industrial dystopian city
+
+- 作品名：Industrial dystopian city
+- 作者：maxde
+- 原始 URL：https://www.artstation.com/artwork/ZakKmG
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-19
+- 尺寸：3002×1326
+- SHA256：d9b82f1eaae10e578023ec6806c61074a8ef5dbe6835245957a515863b0c3833
+- 许可备注：版权归 maxde；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## edwardyong1995-fog-rain-temple-3840.jpg · Fog,Rain temple
+
+- 作品名：Fog,Rain temple
+- 作者：edwardyong1995
+- 原始 URL：https://www.artstation.com/artwork/68nkxO
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-19
+- 尺寸：3840×1920
+- SHA256：e398ee42ca30eab9436abbe959db16b9905ccf52206081052826bd4a52c3c004
+- 许可备注：版权归 edwardyong1995；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## jobpmenting-cyberpunk-city-night-3840.jpg · Cyberpunk city night
+
+- 作品名：Cyberpunk city night
+- 作者：jobpmenting
+- 原始 URL：https://www.artstation.com/artwork/oO6vz4
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-19
+- 尺寸：3840×2160
+- SHA256：7e033a67d54b717cf6fd4800b8e87757c597559716c91b11721ec9464fbb7cc4
+- 许可备注：版权归 jobpmenting；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## kyra_xiao-fog-city-1920.jpg · fog city
+
+- 作品名：fog city
+- 作者：kyra_xiao
+- 原始 URL：https://www.artstation.com/artwork/xJRyv4
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-19
+- 尺寸：1920×817
+- SHA256：fa0cacec087d4092f9db93d80f1b4ba48a30761f35d67a6aa8af44a8364336a7
+- 许可备注：版权归 kyra_xiao；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## lizhume-mountain-village-1920.jpg · Mountain Village
+
+- 作品名：Mountain Village
+- 作者：lizhume
+- 原始 URL：https://www.artstation.com/artwork/nY08Ao
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-19
+- 尺寸：1920×960
+- SHA256：87265b18be844815643fb8abe3f36181c823456afe6391410c207bae11470cca
+- 许可备注：版权归 lizhume；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## popgogojoker-cloud-top-palace-3840.jpg · Cloud top Palace
+
+- 作品名：Cloud top Palace
+- 作者：popgogojoker
+- 原始 URL：https://www.artstation.com/artwork/lvoNa
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-19
+- 尺寸：3840×1385
+- SHA256：84516a942aa3ac4b57cba5d4ba0248ad97f6a7689e76493da67d6fe2e48e9e54
+- 许可备注：版权归 popgogojoker；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## zhouxianglan-fog-city-2879.jpg · Fog City
+
+- 作品名：Fog City
+- 作者：zhouxianglan
+- 原始 URL：https://www.artstation.com/artwork/6bozDO
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-19
+- 尺寸：2879×1102
+- SHA256：f6333aea9bebac5bf8bb3176b1bc349ffad03f543ce591b85f9e1a850a4347c8
+- 许可备注：版权归 zhouxianglan；ArtStation 公开作品；仅作视觉参考，不可自由商用。
