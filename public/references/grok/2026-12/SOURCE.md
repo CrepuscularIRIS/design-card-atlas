@@ -987,3 +987,100 @@
 - 尺寸：2879×1102
 - SHA256：f6333aea9bebac5bf8bb3176b1bc349ffad03f543ce591b85f9e1a850a4347c8
 - 许可备注：版权归 zhouxianglan；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## diegocz-day-night-cyberpunk-city-1920.jpg · Day & Night / Cyberpunk City Concept Art
+
+- 作品名：Day & Night / Cyberpunk City Concept Art
+- 作者：diegocz
+- 原始 URL：https://www.artstation.com/artwork/b5Z8ma
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（large）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-25
+- 尺寸：1920×1080
+- SHA256：ad59b5496c1b134d01b8c1954393be3bb657a893d40966df6e8d3f846d5a0cb6
+- 许可备注：版权归 diegocz；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## barbara_miranda-iron-nest-temple-3840.jpg · Iron Nest Temple
+
+- 作品名：Iron Nest Temple
+- 作者：barbara_miranda
+- 原始 URL：https://www.artstation.com/artwork/04PL0V
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-25
+- 尺寸：3840×1851
+- SHA256：8808e1355cf4501d92abb5797113a480901fb42b941331b874c8bb3aa341e539
+- 许可备注：版权归 barbara_miranda；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## edd-ga-thalas-city-of-black-sea-3508.jpg · Thalas, The city of black sea
+
+- 作品名：Thalas, The city of black sea
+- 作者：edd-ga
+- 原始 URL：https://www.artstation.com/artwork/0X5Q2y
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-25
+- 尺寸：3508×2485
+- SHA256：6b905d3048a819ab05bb1b0c7f652c9f84a74e8c051f3a139aa097568a03191f
+- 许可备注：版权归 edd-ga；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## xiaolong_wang-ue5-village-3840.jpg · UE5 - Village
+
+- 作品名：UE5 - Village
+- 作者：xiaolong_wang
+- 原始 URL：https://www.artstation.com/artwork/LRvqB0
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-25
+- 尺寸：3840×1785
+- SHA256：4db1b6aaa875000fd969c9967508cbb1b155383d77857e1ef4f4fcabd7e81d11
+- 许可备注：版权归 xiaolong_wang；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## andrewasatiani-gate-of-the-narrow-land-2560.jpg · Gate of the Narrow Land
+
+- 作品名：Gate of the Narrow Land
+- 作者：andrewasatiani
+- 原始 URL：https://www.artstation.com/artwork/1LLz9o
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-25
+- 尺寸：2560×1072
+- SHA256：6ba4938427918c6c94685aac7cb9bfd57a2657323b2404f910ca1d96b23f20d4
+- 许可备注：版权归 andrewasatiani；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## ps_1900-mountain-redoubt-3840.jpg · Mountain Redoubt
+
+- 作品名：Mountain Redoubt
+- 作者：ps_1900
+- 原始 URL：https://www.artstation.com/artwork/d80521
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-25
+- 尺寸：3840×2104
+- SHA256：e60e7cfdbb1b930b1a3a3f2196c174563c03f0df477ef82e1c128742dceca079
+- 许可备注：版权归 ps_1900；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## jbobb-chengmen-gate-3840.jpg · 城门 Gate
+
+- 作品名：城门 Gate
+- 作者：jbobb
+- 原始 URL：https://www.artstation.com/artwork/xD1bN2
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图（4k）原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-25
+- 尺寸：3840×1415
+- SHA256：1fa3005ec64e1ee452ff7d3c73d63b648d8c6e1199ac9c351610073808794609
+- 许可备注：版权归 jbobb；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## farsightaxfr-laputa-floating-island-4096.jpg · The floating island of Laputa, Empire of Glass
+
+- 作品名：The floating island of Laputa, Empire of Glass
+- 作者：Farsightaxfr
+- 原始 URL：https://x.com/Farsightaxfr/status/2134416112989213023
+- 类型：静帧-概念（X 原图）
+- 机位/时间/步骤：自 X 帖原图原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-25
+- 尺寸：4096×2249
+- SHA256：ef11fe8c76b5363966927ce9d6fdd29e86699e0576d668ab423d3ae6d497d1aa
+- 许可备注：版权归 Farsightaxfr；X 公开作品；仅作视觉参考，不可自由商用。
+
