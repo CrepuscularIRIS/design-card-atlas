@@ -1084,3 +1084,99 @@
 - SHA256：ef11fe8c76b5363966927ce9d6fdd29e86699e0576d668ab423d3ae6d497d1aa
 - 许可备注：版权归 Farsightaxfr；X 公开作品；仅作视觉参考，不可自由商用。
 
+
+## codewithsergi-volumetric-clouds-fog-city-2560.jpg · Volumetric clouds and fog over a city
+
+- 作品名：Volumetric clouds and fog over a city
+- 作者：CodeWithSergi
+- 原始 URL：https://x.com/CodeWithSergi/status/2137282403693658250
+- 类型：静帧-概念（X 原图）
+- 机位/时间/步骤：自 X 帖原图原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-29
+- 尺寸：2560×1440
+- SHA256：cda07aa71100183b922bc541f563b451e27d989483460cf3888cd0fbc19310d3
+- 许可备注：版权归 CodeWithSergi；X 公开作品；仅作视觉参考，不可自由商用。
+
+## alesandro-grand-mountain-citadel-2700.jpg · Grand Mountain Citadel – Fantasy Fortress Scene
+
+- 作品名：Grand Mountain Citadel – Fantasy Fortress Scene
+- 作者：alesandro
+- 原始 URL：https://www.artstation.com/artwork/5WaWQP
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-29
+- 尺寸：2700×1200
+- SHA256：c73588655e2dca8567dd4186af60470f518b4424c73edf0897608a0e90933190
+- 许可备注：版权归 alesandro；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## andrej_kosanovic-jungle-temple-2048.jpg · Jungle Temple
+
+- 作品名：Jungle Temple
+- 作者：andrej_kosanovic
+- 原始 URL：https://www.artstation.com/artwork/wrR9n6
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-29
+- 尺寸：2048×1152
+- SHA256：4c27eee1a0998083a6febc0b2e9e716424bd4ac42a200abb1bd4dbea33440274
+- 许可备注：版权归 andrej_kosanovic；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## inkelk-gloomy-city-3585.jpg · Gloomy city
+
+- 作品名：Gloomy city
+- 作者：inkelk
+- 原始 URL：https://www.artstation.com/artwork/XB0K9R
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-29
+- 尺寸：3585×1709
+- SHA256：4cb02c226f918d0552a708d43a72ea5154e7de97624a7931873716d52bd7d0b8
+- 许可备注：版权归 inkelk；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## pitterliu-megacity-01-2500.jpg · Megacity-01
+
+- 作品名：Megacity-01
+- 作者：pitterliu
+- 原始 URL：https://www.artstation.com/artwork/8e0Q3R
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-29
+- 尺寸：2500×1406
+- SHA256：cc391364b73c7ebeb0c20129f1a75fdb0864d87b8b24223eea8fe0fa85328c1c
+- 许可备注：版权归 pitterliu；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## tiangpong-to-cold-mists-3066.jpg · To Cold Mists
+
+- 作品名：To Cold Mists
+- 作者：tiangpong
+- 原始 URL：https://www.artstation.com/artwork/6a3xK5
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-29
+- 尺寸：3066×2182
+- SHA256：e8060b6d710aae595581668a1d83b83439abd9be78115535cfaf124a2dbf6d59
+- 许可备注：版权归 tiangpong；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## dannasong-ancient-city-3721.jpg · Ancient City
+
+- 作品名：Ancient City
+- 作者：dannasong
+- 原始 URL：https://www.artstation.com/artwork/OmGmvK
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-29
+- 尺寸：3721×1816
+- SHA256：ba7a39088817937bbd1d61625a1dbe670451e51d49324a588e7dc443614ab65f
+- 许可备注：版权归 dannasong；ArtStation 公开作品；仅作视觉参考，不可自由商用。
+
+## balajibala-forgotten-sanctuary-1920.jpg · "The Forgotten Sanctuary" – Unreal Engine 5 Environment Design
+
+- 作品名："The Forgotten Sanctuary" – Unreal Engine 5 Environment Design
+- 作者：balajibala
+- 原始 URL：https://www.artstation.com/artwork/6LG095
+- 类型：静帧-概念（ArtStation 官方 CDN 静帧）
+- 机位/时间/步骤：自 ArtStation 项目对应 CDN 官方大图原尺寸保存，未放大、改色或重绘。动态画面不适用。
+- 截取日期：2026-12-29
+- 尺寸：1920×1080
+- SHA256：f55af703f716112fda837c854e882d72f481b00c6bfc955cd71ab36fb6534df6
+- 许可备注：版权归 balajibala；ArtStation 公开作品；仅作视觉参考，不可自由商用。
